@@ -1,5 +1,17 @@
 #!/bin/bash
 
+# Nothing is built or installed before the user accepts the terms
+if [ "$1" != "--accept-terms" ]; then
+    echo "Battery Monitor is provided \"as is\", without any warranty. You use it at your own risk."
+    echo "It is free for everyone, and nobody may sell it."
+    echo "Read LICENSE and DISCLAIMER.md, and check the code before you run it."
+    read -r -p "Type \"I agree\" if you accept them: " answer
+    if [ "$answer" != "I agree" ]; then
+        echo "Nothing was installed." >&2
+        exit 1
+    fi
+fi
+
 # Function to check if a command exists
 command_exists() {
     command -v "$1" >/dev/null 2>&1

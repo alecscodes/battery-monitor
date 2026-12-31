@@ -76,6 +76,8 @@ Keeping your MacBook's battery between 40% and 60% charge can significantly exte
    ./scripts/setup.sh
    ```
 
+   It asks you to accept the [license](LICENSE) and the [disclaimer](DISCLAIMER.md) before it builds or installs anything. In a script that nobody watches, use `./scripts/setup.sh --accept-terms`, which means that you have read and accept them.
+
 That's it! The app is now running and will start automatically when you log in.
 
 ## ⚙️ How It Works
