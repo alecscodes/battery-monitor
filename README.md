@@ -116,4 +116,8 @@ Found a bug? Have a suggestion? Please open an issue on our GitHub repository.
 
 ## ⚖️ License
 
-MIT License - Feel free to use, modify, and distribute this software.
+[MIT License](LICENSE) - Feel free to use, modify, and distribute this software.
+
+## ⚠️ Disclaimer
+
+Battery Monitor is provided **"as is"**, without warranty of any kind. You use it at your own risk, and the authors are not liable for any loss or damage, to the maximum extent permitted by law. Read the full [disclaimer](DISCLAIMER.md).
